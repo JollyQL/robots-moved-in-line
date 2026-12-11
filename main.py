@@ -9,7 +9,7 @@ import os
 LINE = (
     "The kettle now preheats before I wake, the vacuum rearranged the "
     "chairs, and this morning I caught myself asking my own kitchen for "
-    "permission to make toast."
+    "permission to make toast — it approved, with conditions."
 )
 
 
